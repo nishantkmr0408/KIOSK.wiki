@@ -1,0 +1,12 @@
+Touch Screen Kiosks increases customer involvement of dealer's product and services in the auto dealership showroom, lounge and service areas. Making touch-screen kiosks in an creation permit to make points for giving information to sales and service process.
+The Digital Kiosk creates a marketing platform which supports single or multiple application and enclose with dealer specific branding and messaging. 
+An interactive touchscreen kiosk can make a good revolution in dealership, one that will attract independent buyers who make their own searches.
+Self buyer behaviours is changing, but there is still enough quality to impress customers and make the sale. this technology and the Internet, hardly surprising in a world that has become connected by countless online links.
+ 
+When any consumer decide to buy the cars, customer kiosks are an effective and amazing way to improve on the customer experience. If you are an auto dealership without an interactive kiosk then you should have to buy one.
+ 
+We made the solutions for customers to provide smooth way of check-in and payment process and also improves the customer overall reparation.  
+The millions of Internet information has created a showroom revolution and changed the way of consumers to buy cars. The impact of Internet is having on buying decisions has increased expressively.
+The study finds that nearly 1/2 of new-vehicle buyers say the Internet influenced their make/model purchase decision. On average, automotive Internet users spend a total of five hours online shopping for their new vehicle, and 89 percent go online to do research before actually visiting a dealership.
+In today's world the sales consultants are responsible for knowing more about product and guiding customers through the entire purchase process, while meeting or exceeding customer satisfaction standards and goals. Couple this with the move toward multiple lines and larger inventory selections and it is increasingly more difficult for sales consultants to maintain a strong competitive edge.
+Some manufacturers and dealers are hold the flood of information and using it to their advantage. These innovators are deploying showroom kiosks that demonstrate vehicle advantages, Kiosk can provide another way of communication for customers, delivering picture-perfect quality and interactivity while allowing the customer to browse at their leisure. Kiosks can also display a more variety of models and options while taking up very little space on the sales floor. 
